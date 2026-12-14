@@ -25,6 +25,7 @@ Claude Code skills for the motion — outbound, ads, SEO, growth.
 - [claude-seo](https://github.com/AgriciDaniel/claude-seo) `MIT` · ★9.1k — 25 sub-skills + 18 agents across technical SEO, schema, GEO/AEO.
 - [claude-ads](https://github.com/AgriciDaniel/claude-ads) `MIT` · ★6.1k — 250+ paid-ads checks across Google, Meta, LinkedIn, TikTok.
 - [ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills) `MIT` · ★2.6k — Eric Siu: growth experiments, sales pipeline, content ops.
+- [Akii Content Translation & Localization](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/main/skills/content-translation) `MIT` — Claude Code skill for adapting launch and SEO content to target locales, with locale-specific keyword research and hreflang guidance.
 
 ## AI agent frameworks
 What you build the engine on.
