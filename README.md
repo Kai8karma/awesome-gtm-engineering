@@ -43,6 +43,7 @@ What you build the engine on.
 The learning layer — institutional memory that compounds.
 - [mem0](https://github.com/mem0ai/mem0) `Apache-2.0` · ★58k — memory layer for AI apps and agents.
 - [Letta](https://github.com/letta-ai/letta) `Apache-2.0` · ★23k — stateful agents with long-term memory (formerly MemGPT).
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 
 ## Evals & rigor
 A method you can't measure is faith — and faith doesn't belong in a pipeline. Prove it before you ship it.
